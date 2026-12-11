@@ -1,6 +1,6 @@
 # Práctica PostgreSQL y Odoo
 
-la palabra comando esta entre comllas ya que no estoy muy seguro si se le llama asi.
+la palabra comando esta entre comillas ya que no estoy muy seguro si se le llama asi.
 
 ## Declaración de uso de IA
 
