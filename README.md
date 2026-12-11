@@ -188,4 +188,4 @@ EXPLAIN ANALYZE después del index
 
 ### Conclusión
 
-Durante la carga el contenedor de `odoo19-db-1` fue el que consumió más recursos, alcanzando un **105.07 % de CPU** y **528.4 MiB de RAM**. Tener un índice acelera las lecturas (bajando de 85 ms a 1 ms), pero tiene como desventaja que ocupa espacio adicional en disco y ralentiza las escrituras (`INSERT`, `UPDATE`, `DELETE`) al tener que actualizarse con cada cambio."# Tarea-14" 
+En la carga el contenedor de `odoo19-db-1` fue el que consumió más recursos según se puede ver en la foto de la terminal, llegando a un **105.07 % de CPU** y **528.4 MiB de RAM**. Tener el índice acelera las lecturas (bajando de 85 ms a 1 ms) una caída de tiempo significativa, pero tiene como desventaja que ocupa espacio adicional en disco y ralentiza las escrituras (`INSERT`, `UPDATE`, `DELETE`) al tener que actualizarse con cada cambio."# Tarea-14" 
